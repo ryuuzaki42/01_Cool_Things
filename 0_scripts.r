@@ -882,6 +882,9 @@ rm $tmpFile # Delete the tmpFile
                     # in the last specified ARRAY, with a single occurrence of that character
         tr -s ' ' < a.txt > b.txt
 
+    ## Remove HTML/XML tags - sed clean HTML tags
+        sed -E 's/<[^>]+>//g' file.html
+
 ## Remove '\r' (return)
     ## Useful in subtitles or text files to use with grep
     tr -d '\r' < a.txt > b.txt
