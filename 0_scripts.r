@@ -7,7 +7,7 @@
 # me envie um e-mail. Ficarei Grato!
 # e-mail: joao42lbatista@gmail.com
 #
-# Last update: 19/11/2026
+# Last update: 22/11/2026
 #
 
 ## Process with more CPU use
@@ -1247,9 +1247,10 @@ $ paste arq1.txt arq2.txt
     # Kernel developers maintain a ugly compatibility layer to still support wireless-tools,
     # and this compatibility layer often lies.
 
-## grep com mais de um valor
-    cat file.txt | grep -E "Cell|Encryption|Quality|Last beacon|ESSID"
-    # grep -E é o mesmo que egrep, aceita "A|B" e 'A|B'
+## Grep
+    ## grep with multiple values
+        cat file.txt | grep -E "Cell|Encryption|Quality|Last beacon|ESSID"
+        # grep -E is the same as egrep; it accepts "A|B" as well as 'A|B'
 
 ## Saída de um processo para outro
     # tee >(proc1) >(proc2) >(proc3) | proc4
