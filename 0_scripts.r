@@ -1250,10 +1250,28 @@ $ paste arq1.txt arq2.txt
     # Kernel developers maintain a ugly compatibility layer to still support wireless-tools,
     # and this compatibility layer often lies.
 
-## Grep
+## grep
     ## grep with multiple values
         cat file.txt | grep -E "Cell|Encryption|Quality|Last beacon|ESSID"
         # grep -E is the same as egrep; it accepts "A|B" as well as 'A|B'
+
+    ## grep show only number of occurrences
+        ## Only first occurrence # -m --max-count
+            cat file.txt | grep -m 1 "Cell"
+
+        ## first until fifth occurrence
+            cat file.txt | grep -m 5 "Cell"
+
+    ## Grep lines before occurrence # -B --before-context
+        ## 4 lines before
+            cat file.txt | grep -B 4 "Cell"
+
+    ## Grep lines before occurrence # -A --after-context
+        cat file.txt | grep -A 4 "Cell"
+
+    ## Grep lines before and after the occurrence
+        ## 2 lines before and 4 lines after
+            cat file.txt | grep -A 4 -B 2 "Cell"
 
 ## Saída de um processo para outro
     # tee >(proc1) >(proc2) >(proc3) | proc4
