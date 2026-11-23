@@ -17,8 +17,11 @@
 #
 # Script: Check Slackware configurations files are equal with the system
 #
-# Last update: 22/09/2026
+# Last update: 23/11/2026
 #
+NC='\033[0m' # reset/no color
+BLUE='\e[1;34m'
+
 echo -e "\nUse with program to compare the files?"
 echo -n "1 diff, 2 sdiff, 3 kdiff3, 4 smartsynchronize, 5 other (default is 4): "
 read -r number_prog
@@ -35,11 +38,11 @@ else #"$number_prog" == 5
     echo -n "Use with program: "
     read -r program
 fi
-echo -e "\nUsing as diff tool: $program\n"
+echo -e "\nUsing as diff tool: $program"
 
 check_file() {
     command_run="$program $1 $2"
-    echo -e "\n # $command_run #"
+    echo -e "\n $BLUE$command_run$NC\n"
     eval "$command_run"
 }
 
