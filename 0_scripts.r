@@ -7,7 +7,7 @@
 # me envie um e-mail. Ficarei Grato!
 # e-mail: joao42lbatista@gmail.com
 #
-# Last update: 22/11/2026
+# Last update: 29/11/2026
 #
 
 ## Process with more CPU use
@@ -875,10 +875,10 @@ rm $tmpFile # Delete the tmpFile
         sed -i '1itask goes here' todo.txt
 
     ## sed add ' in the begin
-        echo "abc" | sed 's/^/'/'
+        echo "abc" | sed "s/^/'/"
         'abc
 
-    ## sed add .mp3 in the end
+    ##' sed add .mp3 in the end
         echo "abc" | sed 's/$/.mp3/'
         abc.mp3
 
