@@ -880,7 +880,12 @@ rm $tmpFile # Delete the tmpFile
         sed -i '1s/^/task goes here\n/' todo.txt
 
         ## Or
-        sed -i '1itask goes here' todo.txt
+            sed -i '1i #!/bin/bash' script.sh
+
+    ## sed create file backup before edit and edit
+        # Create a backup with '.back', can be other 'extension'
+        # Add 42 in the begin of file.txt
+        sed -i.back '1l 33' file.txt
 
     ## sed add ' in the begin
         echo "abc" | sed "s/^/'/"
