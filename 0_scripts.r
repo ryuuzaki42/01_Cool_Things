@@ -295,23 +295,6 @@ kdewallet=Chromium,Opera,Chrome
 ## Best way to unplug a USB external hard-drive after proper unmounting
     udisks --detach /dev/sdX
 
-## sed add text in begin of file
-sed -i '1s/^/task goes here\n/' todo.txt
-    ## Or
-sed -i '1itask goes here' todo.txt
-
-## sed add ' in the begin
-    echo "abc" | sed 's/^/'/'
-'abc
-
-## sed add .mp3 in the end
-    echo "abc" | sed 's/$/.mp3/'
-abc.mp3
-
-## sed duplicate text in a line
-    echo "abc d efg" | sed 's/.*/& &/'
-abc d efg abc d efg
-
 ## Rename a Linux network interface without Udev/Reboot
     ## eth1 to eth0
         ifconfig eth1 down
@@ -884,6 +867,24 @@ rm $tmpFile # Delete the tmpFile
 
     ## Remove HTML/XML tags - sed clean HTML tags
         sed -E 's/<[^>]+>//g' file.html
+
+    ## sed add text in begin of file
+        sed -i '1s/^/task goes here\n/' todo.txt
+
+        ## Or
+        sed -i '1itask goes here' todo.txt
+
+    ## sed add ' in the begin
+        echo "abc" | sed 's/^/'/'
+        'abc
+
+    ## sed add .mp3 in the end
+        echo "abc" | sed 's/$/.mp3/'
+        abc.mp3
+
+    ## sed duplicate text in a line
+        echo "abc d efg" | sed 's/.*/& &/'
+        abc d efg abc d efg
 
 ## Remove '\r' (return)
     ## Useful in subtitles or text files to use with grep
