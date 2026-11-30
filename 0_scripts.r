@@ -7,7 +7,7 @@
 # me envie um e-mail. Ficarei Grato!
 # e-mail: joao42lbatista@gmail.com
 #
-# Last update: 29/11/2026
+# Last update: 30/11/2026
 #
 
 ## Process with more CPU use
@@ -649,8 +649,21 @@ rm $tmpFile # Delete the tmpFile
 ## Enable ssh X11 on Slackware
     ## The remote server need GUI and that GUI need to be up
 
-    ## To connect
-        ssh -X user@ip
+    ## Enable ssh
+        chmod +x /etc/rc.d/rc.sshd
+
+    ## Connect without X - change user to user in the remote machine
+        ssh user@IP
+
+        ssh -X j@192.168.1.1
+
+    ## Connect with X
+        ssh -X user@IP
+
+        ## Or
+            ssh -Y user@IP
+
+            ssh -Y root@192.168.0.42
 
     ## Added in /etc/ssh/sshd_config
         X11Forwarding yes
@@ -662,14 +675,6 @@ rm $tmpFile # Delete the tmpFile
 
     ## Before connect again, to enable the access to any user to GUI
         xhost +
-
-    ## To connect
-        ssh -X user@ip
-
-        ## or
-            ssh -Y user@ip
-
-            ssh -Y root@192.168.0.42
 
     ## To see connections in the Konsole (look to the IP)
         w
