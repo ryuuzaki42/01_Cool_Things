@@ -7,7 +7,7 @@
 # me envie um e-mail. Ficarei Grato!
 # e-mail: joao42lbatista@gmail.com
 #
-# Last update: 08/06/2026
+# Last update: 07/12/2026
 #
 
 ## Upgrade the kernel
@@ -37,7 +37,7 @@
 
     chmod -x /etc/rc.d/init.d/vbox*
 
-    # ls /lib/modules/
+    ls /lib/modules/
 
     rm -r /lib/modules/"OLD_Version"
 
@@ -62,10 +62,10 @@
 
 ## Clean system
     ## As root
-        clean_tmp_folder_JBs.sh all
+        cleanup_system_JBs.sh root y all y
 
     ## As normal user
-        clean_tmp_folder_JBs.sh all
+        cleanup_system_JBs.sh j y all y
 
     ## As root - Remove old packages logs
         rm_old_logs_JBs.sh
