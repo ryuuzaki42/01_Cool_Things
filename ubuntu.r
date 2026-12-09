@@ -7,7 +7,7 @@
 # me envie um e-mail. Ficarei Grato!
 # e-mail: joao42lbatista@gmail.com
 #
-# Last update: 22/05/2026
+# Last update: 09/12/2026
 #
 
 ## Install
@@ -100,10 +100,13 @@
         To change the configuration click on gear icon
 
 ## Install program in deb package
-    sudo dpkg -i progam.deb
+    ## Recommended wit apt - Needs ./ or /full/path/
+    sudo apt install ./prog.deb
+    ## Or with dpkg - Not resolve dependencies
+        sudo dpkg -i prog.deb
 
-    ## If dependencies are missing
-        sudo apt install -f
+        ## If dependencies are missing
+            sudo apt install -f
 
 ## Apt remove packages not need anymore
     sudo apt autoremove
