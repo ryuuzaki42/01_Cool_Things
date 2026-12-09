@@ -83,6 +83,15 @@
 
         update-grub
 
+## Ubuntu with NVIDIA card freezes during shutdown
+    ## Remove "old" drivers
+        sudo apt purge nvidia*
+
+        sudo apt autoremove
+
+    ## Reinstall "new" recommended drivers
+       sudo ubuntu-drivers autoinstall
+
 ## Install dash to panel
     1. Install Extension Manager
         Ubuntu Software or App Center
@@ -102,6 +111,7 @@
 ## Install program in deb package
     ## Recommended wit apt - Needs ./ or /full/path/
     sudo apt install ./prog.deb
+
     ## Or with dpkg - Not resolve dependencies
         sudo dpkg -i prog.deb
 
