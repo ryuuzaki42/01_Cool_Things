@@ -7,7 +7,7 @@
 # me envie um e-mail. Ficarei Grato!
 # e-mail: joao42lbatista@gmail.com
 #
-# Last update: 19/10/2026
+# Last update: 11/12/2026
 #
 
 about:config
@@ -249,7 +249,7 @@ https://addons.mozilla.org/firefox/addon/sponsorblock/
 https://addons.mozilla.org/firefox/addon/youtube-video-player-speed/
 
     ## Disabled
-https://addons.mozilla.org/pt-BR/firefox/addon/display-inline/
+https://addons.mozilla.org/firefox/addon/display-inline/
     ## Change the Content headers to force images and PDF to open in the browser
         ## Works with
             overleaf.com
@@ -262,9 +262,16 @@ https://addons.mozilla.org/firefox/addon/remove-tracking-params/
         pelando.com.br
         aliexpress.com
 
+    ## Download video
+https://addons.mozilla.org/firefox/addon/quetta-video-downloader/
+
 ## Free VPN - Mega download
-https://addons.mozilla.org/firefox/addon/urban-vpn/
-    https://www.urban-vpn.com/
+    ## Proton VPN
+        https://addons.mozilla.org/en-US/firefox/addon/proton-vpn-firefox-extension/
+            Login account - keep
+
+    ## Urban VPM
+        https://www.urban-vpn.com/
 
 ## Check text
 https://addons.mozilla.org/firefox/addon/languagetool/
@@ -272,7 +279,7 @@ https://addons.mozilla.org/firefox/addon/languagetool/
         https://languagetool.org/
             ## E-mail and password on Keep
 
-https://addons.mozilla.org/firefox/addon/grammarly-1/
+https://www.grammarly.com/browser/firefox
     ## Add to Firefox and login
         https://www.grammarly.com/
             @gmail.com
