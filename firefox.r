@@ -7,7 +7,7 @@
 # me envie um e-mail. Ficarei Grato!
 # e-mail: joao42lbatista@gmail.com
 #
-# Last update: 11/12/2026
+# Last update: 15/12/2026
 #
 
 about:config
@@ -289,6 +289,9 @@ https://www.zotero.org/download/
     ## Disabled 2
 ## VPN2
 https://addons.mozilla.org/firefox/addon/browsec/
+
+## Change user agent
+https://addons.mozilla.org/firefox/addon/uaswitcher/
 
 ## Multi select for YouTube
 https://addons.mozilla.org/firefox/addon/multiselect-for-youtube/
