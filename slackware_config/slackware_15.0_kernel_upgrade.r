@@ -78,9 +78,10 @@
 ## Upgrade Wi-Fi kernel driver
     ## Realtek RTL8852BE Wireless Network driver
 
-    # Turn off your Security Boot in BIOS
+        # Turn off your Security Boot in BIOS
 
         ## Check
+            lspci | grep 'Realtek' | grep "b852"
 
         ## Install
             git clone https://github.com/HRex39/rtl8852be.git
@@ -91,6 +92,21 @@
 
         #ls /lib/modules/"Kernel_Version"/kernel/drivers/net/wireless/8852be.ko
         ls /lib/modules/*/kernel/drivers/net/wireless/8852be.ko
+
+    ## USB Wi-Fi Adapter AC1300
+    ## Realtek RTL88x2BU WiFi USB Driver
+        ## Check
+            lsusb | grep 'Realtek' | grep "88x2"
+
+        ## Install
+            git clone https://github.com/RinCat/RTL88x2BU-Linux-Driver
+            cd RTL88x2BU-Linux-Driver/
+            make -j8
+            make install
+            modprobe 88x2bu
+
+        #ls /lib/modules/"Kernel_Version"/kernel/drivers/net/wireless/88x2bu.ko
+        ls /lib/modules/*/kernel/drivers/net/wireless/88x2bu.ko
 
 ## acpi_call package
     # https://github.com/teleshoes/acpi_call
