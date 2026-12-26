@@ -7,7 +7,7 @@
 # me envie um e-mail. Ficarei Grato!
 # e-mail: joao42lbatista@gmail.com
 #
-# Last update: 07/12/2026
+# Last update: 26/12/2026
 #
 
 ## Upgrade the kernel
@@ -76,16 +76,21 @@
 ---------------------------------------------------------------------
 
 ## Upgrade Wi-Fi kernel driver
-    Linux Wireless Network Realtek RTL8852BE kernel driver
-    https://github.com/HRex39/rtl8852be
+    ## Realtek RTL8852BE Wireless Network driver
 
     # Turn off your Security Boot in BIOS
 
-    git clone https://github.com/HRex39/rtl8852be.git
-    cd rtl8852be
-    make -j8
-    make install
-    modprobe 8852be
+        ## Check
+
+        ## Install
+            git clone https://github.com/HRex39/rtl8852be.git
+            cd rtl8852be/
+            make -j8
+            make install
+            modprobe 8852be
+
+        #ls /lib/modules/"Kernel_Version"/kernel/drivers/net/wireless/8852be.ko
+        ls /lib/modules/*/kernel/drivers/net/wireless/8852be.ko
 
 ## acpi_call package
     # https://github.com/teleshoes/acpi_call
