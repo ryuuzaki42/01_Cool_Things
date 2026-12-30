@@ -150,7 +150,6 @@
 
             ## Video
                 Video >
-                    Remember playback quality changes > Enable
                     Remember video quality > Enable
                     Remember Shorts quality > Enable
                     Disable HDR video > Enable
