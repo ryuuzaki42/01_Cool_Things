@@ -177,9 +177,6 @@
                 Enable old style quality layout
                     > Disable
 
-            ## How to hide notification button
-                > Navigation > Switching the create and notification button > Disable
-
 ## Mirror Android screen on PC over USB or TCP/IP
     # Allows to control the device with the keyboard and the mouse of the computer
     # It does not require any root access. It works on Linux, Windows and macOS
