@@ -7,7 +7,7 @@
 # me envie um e-mail. Ficarei Grato!
 # e-mail: joao42lbatista@gmail.com
 #
-# Last update: 01/11/2026
+# Last update: 30/12/2026
 #
 
 ## Android Private DNS to prevent adds
@@ -65,16 +65,27 @@
     5 Hit Patch. Share APK with Patches. Install APK
     6 Remove Patch Manager
 
-    ## Old
-        https://github.com/YT-Advanced/GmsCore/releases
+-------------------------------------------------------------------------------
+    ## Old APKs
+        ## MicroG - GmsCore
+            https://github.com/ReVanced/GmsCore/releases
 
-    ## Older
-        ## ReVanced Extended
-            https://revancedextended.com/
-            https://github.com/NoName-exe/revanced-extended/releases
+        ## Patch Manager
+            ## ReVanced Manager
+                https://revanced.app/download
+                https://github.com/ReVanced/revanced-manager/releases
 
-        ## Youtube ReVanced
-            https://t.me/revanced_extended_chat
+        ## Old 2
+            https://github.com/YT-Advanced/GmsCore/releases
+
+        ## Old 3
+            ## ReVanced Extended
+                https://revancedextended.com/
+                https://github.com/NoName-exe/revanced-extended/releases
+
+            ## Telegram Youtube ReVanced
+                https://t.me/revanced_extended_chat
+-------------------------------------------------------------------------------
 
     ## Error during install?
         Remove the older version and try again
