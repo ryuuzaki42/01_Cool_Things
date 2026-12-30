@@ -123,10 +123,10 @@
                     > Red
 
             ## Shorts
-                Shorts > Disable resuming shorts player
+                Shorts > Disable resuming on startup
 
             ## Dislike button
-                Return YouTube Dislike button > Disable
+                Return YouTube Dislike > Enable Return YouTube Dislike> Disable
 
             ## Start page and Disable Notification button
                 General >
@@ -137,8 +137,9 @@
                         Hide Shorts button > Enable
                         Switch Create with Notification > Disable
 
+            ## App name and icon
+                Appearance >
                     App name > YT Morphe
-
                     App icon > Morphe black
 
             ## End cards and Download button
