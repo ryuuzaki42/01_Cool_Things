@@ -43,9 +43,10 @@
         ## Xiaomi smartphone
             Put one finger first
 
-## Youtube ReVanced
-    ## MicroG - GmsCore
-        https://github.com/ReVanced/GmsCore/releases
+## YouTube ReVanced
+    ## MicroG - Morphe
+        https://morphe.software/microg
+        https://github.com/MorpheApp/morphe-microg
 
     ## Patch Manager
         ## Morphe Manager
