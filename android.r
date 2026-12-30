@@ -143,7 +143,6 @@
 
             ## End cards and Download button
                 Player
-                    > Action buttons > Hide Download > Enable
                     > Hide end screen cards > Disable
                     > Video description
                         > Hide chapters > Disable
@@ -151,9 +150,9 @@
 
             ## Video
                 Video >
-                    Remember video quality changes > Enable
-                    Remember Shorts quality changes > Enable
                     Remember playback quality changes > Enable
+                    Remember video quality > Enable
+                    Remember Shorts quality > Enable
                     Disable HDR video > Enable
                     Custom playback speed menu > Disable
                     Default playback speed > 1.25x
