@@ -94,16 +94,16 @@
         Check if now do not have two apps. Remove the old one
 
     ## Configuration
-        ## In new versions, break time was moved to from General to
-        ## Time management
-            Photo > Gear > Time management
-                > Remind break > 1 h
-                > Remind bedtime > 22:00 - 06:00
-
+        ## General
             Photo > Gear > General
                 > Appearance > Dark theme
                 > Playback in feeds > Off
                 > Location > Brazil
+
+        ## Time management
+            Photo > Gear > Time management
+                > Remind break > 1 h
+                > Remind bedtime > 22:00 - 06:00
 
         ## Playback
             Photo > Gear > Playback
