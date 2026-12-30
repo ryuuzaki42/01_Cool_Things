@@ -166,12 +166,6 @@
                 ## Enable spoofing to iOS TV
                     Settings > ReVanced > Video > Force original audio language
 
-            ## ---
-
-            ## Flyout menu
-                Enable old style quality layout
-                    > Disable
-
 ## Mirror Android screen on PC over USB or TCP/IP
     # Allows to control the device with the keyboard and the mouse of the computer
     # It does not require any root access. It works on Linux, Windows and macOS
