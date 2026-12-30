@@ -48,11 +48,8 @@
         https://github.com/ReVanced/GmsCore/releases
 
     ## Patch Manager
-        ## ReVanced Manager
-            https://revanced.app/download
-                https://github.com/ReVanced/revanced-manager/releases
-
         ## Morphe Manager
+            https://morphe.software/
             https://github.com/MorpheApp/morphe-manager
 
     1 Download and install MicroG - GmsCore
