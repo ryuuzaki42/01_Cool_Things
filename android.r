@@ -126,14 +126,13 @@
                 Shorts > Disable resuming on startup
 
             ## Dislike button
-                Return YouTube Dislike > Enable Return YouTube Dislike> Disable
+                Return YouTube Dislike > Enable Return YouTube Dislike > Disable
 
             ## Start page and Disable Notification button
-                General >
-                    Star page > Subscriptions
+                Navigation > Start Page >
+                    Default > Subscriptions
 
-                    Navigation buttons >
-                        Hide Shorts button > Enable
+                    Navigation bar >
                         Hide Shorts button > Enable
                         Switch Create with Notification > Disable
 
