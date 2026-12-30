@@ -156,8 +156,6 @@
                     Custom playback speed menu > Disable
                     Default playback speed > 1.25x
 
-                    # Disable playback speed in live stream > Disable
-
             ## Videos play with auto-dubbed audio translations
                 https://github.com/ReVanced/revanced-documentation/blob/main/docs/revanced-resources/troubleshooting.md
 
