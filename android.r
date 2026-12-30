@@ -134,7 +134,7 @@
 
                     Navigation bar >
                         Hide Shorts button > Enable
-                        Switch Create with Notification > Disable
+                        Hide Create button > Enable
 
             ## App name and icon
                 Appearance >
