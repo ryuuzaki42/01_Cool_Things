@@ -109,15 +109,17 @@
             Photo > Gear > Playback
                 > Picture-in-picture > Enable
 
-        ## Background
+        ## Background & downloads
             Photo > Gear > Background
                 > Playback > Always on
+                > Download over Wi-Fi only > Enable
+                > Use SD card > Disable
 
         ## Patch Settings
             Photo > Gear > Settings
 
             ## Seekbar color
-                Seekbar > Enable Custom Seekbar color
+                Player > Seekbar > Enable Custom Seekbar color
                     > Red
 
             ## Shorts
